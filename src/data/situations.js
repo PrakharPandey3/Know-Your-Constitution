@@ -1,0 +1,117 @@
+export const situations = [
+    {
+        id: "police",
+        title: "Police interaction",
+        icon: "shield",
+        summary: "What to do if police stop, question, or arrest you.",
+        rights: [
+            "Right to know the reason for arrest (Article 22).",
+            "Right to consult a lawyer of your choice.",
+            "Right to inform a friend or relative.",
+            "Right to be produced before a magistrate within 24 hours.",
+            "Right to free legal aid if you cannot afford a lawyer.",
+        ],
+        authoritiesCan: [
+            "Stop and question you in connection with an offence.",
+            "Arrest without warrant for cognizable offences.",
+            "Search with a warrant or under specific legal provisions.",
+        ],
+        authoritiesCannot: [
+            "Arrest a woman after sunset and before sunrise (except with magistrate's permission).",
+            "Use third-degree torture or force confessions.",
+            "Take cash 'fines' on the spot.",
+            "Refuse to register a Zero FIR.",
+        ],
+        steps: [
+            "Stay calm; do not run or resist physically.",
+            "Politely ask: 'What is the offence?' and 'Am I under arrest?'",
+            "If arrested, demand a memo signed by a witness.",
+            "Call a lawyer or family member immediately.",
+            "Do not sign any document you don't understand.",
+        ],
+        relatedSections: ["Article 22", "CrPC 154", "Article 21"],
+    },
+    {
+        id: "tenant",
+        title: "Tenant / Landlord disputes",
+        icon: "home",
+        summary: "Your rights as a tenant — eviction, deposit, repairs.",
+        rights: [
+            "Right to written notice before eviction (15–30 days as per state).",
+            "Right to refund of security deposit.",
+            "Right to peaceful possession during the tenancy.",
+            "Right to essential services (water, electricity).",
+        ],
+        authoritiesCan: [
+            "Landlord can seek eviction through civil court for valid reasons.",
+            "Landlord can inspect with prior notice.",
+        ],
+        authoritiesCannot: [
+            "Cannot lock you out or cut utilities to force eviction.",
+            "Cannot enter without notice.",
+            "Cannot withhold deposit without itemized reason.",
+        ],
+        steps: [
+            "Have a written rent agreement; pay via bank transfer.",
+            "Send a legal notice through a lawyer for any dispute.",
+            "File complaint at Rent Control Tribunal or civil court.",
+            "For forcible eviction, file police complaint under IPC 441 / 506.",
+        ],
+        relatedSections: ["Rent Control Act"],
+    },
+    {
+        id: "workplace",
+        title: "Workplace issues",
+        icon: "briefcase",
+        summary: "Wages, harassment, wrongful termination.",
+        rights: [
+            "Right to timely wages (Payment of Wages Act).",
+            "Right to safe workplace free of sexual harassment (PoSH Act 2013).",
+            "Right to gratuity, PF, and notice period as per contract.",
+            "Right to file complaint with Internal Committee for harassment.",
+        ],
+        authoritiesCan: [
+            "Employer can terminate as per contract and labour law.",
+            "Employer can issue warnings for misconduct after due process.",
+        ],
+        authoritiesCannot: [
+            "Cannot withhold salary or PF without legal basis.",
+            "Cannot terminate without notice/severance for permanent staff.",
+            "Cannot retaliate for filing harassment complaints.",
+        ],
+        steps: [
+            "Document everything: emails, payslips, written warnings.",
+            "Raise written complaint to HR / Internal Committee.",
+            "Approach Labour Commissioner for wage/PF disputes.",
+            "File case in Labour Court or under PoSH Act for harassment.",
+        ],
+        relatedSections: ["IPC 354", "IPC 498A"],
+    },
+    {
+        id: "online-fraud",
+        title: "Online fraud / scams",
+        icon: "shield-alert",
+        summary: "UPI scams, phishing, fake calls, identity theft.",
+        rights: [
+            "Right to report at cybercrime.gov.in.",
+            "Right to call 1930 cyber helpline within 'golden hour'.",
+            "Right to demand bank reverse fraudulent transactions if reported promptly.",
+        ],
+        authoritiesCan: [
+            "Cybercrime cell can investigate and freeze accounts.",
+            "Banks can reverse if reported within 3 working days under RBI rules.",
+        ],
+        authoritiesCannot: [
+            "Police cannot refuse to register cybercrime FIR.",
+            "Banks cannot deny zero-liability for fraud reported timely.",
+        ],
+        steps: [
+            "Call 1930 immediately — every minute matters.",
+            "Report at cybercrime.gov.in with screenshots and transaction IDs.",
+            "Inform bank in writing within 3 working days.",
+            "Change all passwords and enable 2FA.",
+            "File FIR at local cyber police station.",
+        ],
+        relatedSections: ["IT Act 66D", "IPC 420"],
+    },
+];
